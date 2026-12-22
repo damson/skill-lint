@@ -17,7 +17,7 @@ inputs:
   harness-ref:
     description: Commit of damson/agent-config-harness to run the linter from. Pinned so a harness change cannot silently change what this action enforces.
     required: false
-    default: b7ad5f193602d5470aad2a8694329a2f95567600
+    default: b85c8edac9e78c737fee8b6c808be1a137fb84c4
 
 runs:
   using: composite
